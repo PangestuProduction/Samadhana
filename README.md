@@ -1,0 +1,2 @@
+# Samadhana
+Sebuah aplikasi keuangan
